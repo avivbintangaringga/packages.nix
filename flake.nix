@@ -98,7 +98,7 @@
               nativeBuildInputs =
                 lib.optionals isZip [ pkgs.unzip ]
                 ++ lib.optionals isDeb [ pkgs.dpkg ]
-                ++ lib.optionals pkgs.stdenv.isLinux [ pkgs.autoPatchelfHook ];
+                ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [ pkgs.autoPatchelfHook ];
               pname = name;
               sourceRoot = ".";
             }

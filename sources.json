@@ -1,4 +1,20 @@
 {
+  "streamtube": {
+    "owner": "Avaneesh-Inamdar",
+    "repo": "Stream-Tube-Desktop",
+    "tagPrefix": "v",
+    "prerelease": true,
+    "version": "0.7.5-alpha",
+    "bins": [
+      "streamtube"
+    ],
+    "assets": {
+      "x86_64-linux": {
+        "name": "streamtube_{version}_amd64.deb",
+        "hash": "sha256-ldSm9Sw7R7NYmuTc1kRxA2D2t8DHHjuXoCWqi5VS3KA="
+      }
+    }
+  },
   "ytm-rs": {
     "owner": "grapedjuice",
     "repo": "ytm-rs",
