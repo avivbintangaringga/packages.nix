@@ -1,13 +1,13 @@
 {
   "fd": {
-    "owner": "sharkdp",
-    "repo": "fd",
+    "owner": "grapedjuice",
+    "repo": "ytm-rs",
     "prerelease": false,
     "tagPrefix": "v",
     "version": "0",
-    "bins": ["fd"],
+    "bins": ["ytm-rs"],
     "assets": {
-      "x86_64-linux":   { "name": "fd-{tag}-x86_64-unknown-linux-musl.tar.gz",  "hash": "" },
+      "x86_64-linux":   { "name": "ytm-rs-{version}-linux-x86_64.tar.gz",  "hash": "" }
     }
   }
 }
