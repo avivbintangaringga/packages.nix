@@ -31,5 +31,20 @@
         "hash": "sha256-2yZGY9oCfEp0o/5SygEtI06htRevCKoM5khvE4fVRlQ="
       }
     }
+  },
+  "libredb-studio": {
+    "owner": "libredb",
+    "repo": "libredb-studio",
+    "tagPrefix": "",
+    "version": "1.2.0",
+    "bins": [
+      "libredb-studio-desktop"
+    ],
+    "assets": {
+      "x86_64-linux": {
+        "name": "libredb-studio-desktop_{version}_amd64.deb",
+        "hash": "sha256-bF3KbZiBTBN5PKuvvLP3BQFiVvZA9FdQ2GlbH+T4DPU="
+      }
+    }
   }
 }
