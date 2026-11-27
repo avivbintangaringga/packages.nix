@@ -1,0 +1,13 @@
+{
+  "fd": {
+    "owner": "sharkdp",
+    "repo": "fd",
+    "prerelease": false,
+    "tagPrefix": "v",
+    "version": "0",
+    "bins": ["fd"],
+    "assets": {
+      "x86_64-linux":   { "name": "fd-{tag}-x86_64-unknown-linux-musl.tar.gz",  "hash": "" },
+    }
+  }
+}
