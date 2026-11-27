@@ -121,7 +121,7 @@
           base;
     in
     {
-      overlays.default = final: _prev: self.packages.${final.stdenv.hostPlatform.system} or { };
+      overlays.default = _final: prev: self.packages.${prev.stdenv.hostPlatform.system} or { };
       packages = forAllSystems (
         pkgs:
         let
