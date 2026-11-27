@@ -1,13 +1,19 @@
 {
-  "fd": {
+  "ytm-rs": {
     "owner": "grapedjuice",
     "repo": "ytm-rs",
-    "prerelease": false,
     "tagPrefix": "v",
-    "version": "0",
-    "bins": ["ytm-rs"],
+    "prerelease": false,
+    "tagRegex": "",
+    "version": "2.0.3",
+    "bins": [
+      "ytm-rs"
+    ],
     "assets": {
-      "x86_64-linux":   { "name": "ytm-rs-{version}-linux-x86_64.tar.gz",  "hash": "" }
+      "x86_64-linux": {
+        "name": "ytm-rs_{version}_amd64.deb",
+        "hash": "sha256-2yZGY9oCfEp0o/5SygEtI06htRevCKoM5khvE4fVRlQ="
+      }
     }
   }
 }
