@@ -4,14 +4,14 @@
     "repo": "Stream-Tube-Desktop",
     "tagPrefix": "v",
     "prerelease": true,
-    "version": "1.0.0",
+    "version": "1.0.2",
     "bins": [
       "streamtube"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "streamtube_{version}_amd64.deb",
-        "hash": "sha256-fMcm1tRlIhrofMy0WW4de5rDaf0mjO1kcwE+SMRmoTM="
+        "hash": "sha256-dYZAJx7dR2KrVF7LUCR8siDEEDopl09Wp4gOfDmqTe8="
       }
     }
   },
@@ -21,14 +21,14 @@
     "tagPrefix": "v",
     "prerelease": false,
     "tagRegex": "",
-    "version": "2.0.3",
+    "version": "0.4.0",
     "bins": [
       "ytm-rs"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "ytm-rs_{version}_amd64.deb",
-        "hash": "sha256-2yZGY9oCfEp0o/5SygEtI06htRevCKoM5khvE4fVRlQ="
+        "hash": "sha256-NoqtuGjLSWwGBqv/k5rp6woA7k1S7JLpp9zXbRQTyYk="
       }
     }
   },
