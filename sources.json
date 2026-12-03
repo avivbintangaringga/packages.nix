@@ -21,14 +21,14 @@
     "tagPrefix": "v",
     "prerelease": false,
     "tagRegex": "",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "bins": [
       "ytm-rs"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "ytm-rs_{version}_amd64.deb",
-        "hash": "sha256-NoqtuGjLSWwGBqv/k5rp6woA7k1S7JLpp9zXbRQTyYk="
+        "hash": "sha256-/TND7Q9TCWU3T4zrVx/UMvBJRjy8Lvaut11dI7KxsWs="
       }
     }
   },
