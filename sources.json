@@ -4,14 +4,14 @@
     "repo": "Stream-Tube-Desktop",
     "tagPrefix": "v",
     "prerelease": true,
-    "version": "1.0.5",
+    "version": "1.0.6",
     "bins": [
       "streamtube"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "streamtube_{version}_amd64.deb",
-        "hash": "sha256-kAxDnBNGq7Lzoj1vp+beo1R7Ul6ST9uYqU3ulUVYvQw="
+        "hash": "sha256-bHCFkvKp1XIDOEefgAl6uZDaWh34TYqUPzjL3juIwtw="
       }
     }
   },
