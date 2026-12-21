@@ -21,14 +21,14 @@
     "tagPrefix": "v",
     "prerelease": false,
     "tagRegex": "",
-    "version": "0.4.2",
+    "version": "0.5.0",
     "bins": [
       "ytm-rs"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "ytm-rs_{version}_amd64.deb",
-        "hash": "sha256-LJ4//AU7iqKK1JtG3wdlvcODb24AkOZ3CI8PE8kqPF4="
+        "hash": "sha256-9QcSeLaj73rY36ak09OaNoDiCNFT7tOA1aaSOodkSkA="
       }
     }
   },
@@ -36,14 +36,14 @@
     "owner": "libredb",
     "repo": "libredb-studio",
     "tagPrefix": "",
-    "version": "2.4.0",
+    "version": "2.5.0",
     "bins": [
       "libredb-studio-desktop"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "libredb-studio-desktop_{version}_amd64.deb",
-        "hash": "sha256-e3iHP4WE/A6W0B6ybKtgmx8bWdTFKZyecyPsKo5ee8s="
+        "hash": "sha256-atsS6aS8P2+mugvdmRoZvd9+yWEQvpoEsx85QPmGbW0="
       }
     }
   }
