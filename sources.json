@@ -4,14 +4,14 @@
     "repo": "Stream-Tube-Desktop",
     "tagPrefix": "v",
     "prerelease": true,
-    "version": "1.0.7",
+    "version": "1.2.0",
     "bins": [
       "streamtube"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "streamtube_{version}_amd64.deb",
-        "hash": "sha256-zIgioBvTpvWx7Sp3R4K5YP9gs7PFt9ylGeYlw6FCesU="
+        "hash": "sha256-fI3fQ/24YlY+YQnOO0uDVKfRvSJYUs9aiLdJytE6oqw="
       }
     }
   },
@@ -36,14 +36,14 @@
     "owner": "libredb",
     "repo": "libredb-studio",
     "tagPrefix": "",
-    "version": "2.5.0",
+    "version": "2.6.0",
     "bins": [
       "libredb-studio-desktop"
     ],
     "assets": {
       "x86_64-linux": {
         "name": "libredb-studio-desktop_{version}_amd64.deb",
-        "hash": "sha256-atsS6aS8P2+mugvdmRoZvd9+yWEQvpoEsx85QPmGbW0="
+        "hash": "sha256-xG1MsWd91Ddg6Il49fZ+K5CTYShetgRn0JJbcy1g6JY="
       }
     }
   }
